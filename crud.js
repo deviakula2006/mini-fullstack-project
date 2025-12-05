@@ -3,7 +3,7 @@ import { url } from './metadata.js';
 const nameInput = document.getElementById("nameInput");
 const addBtn = document.getElementById("addbtn");
 const list = document.getElementById("list");
-
+ 
 loadData();
 
 addBtn.onclick = function () {
